@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.container{
+    
+    width: 100%;
+    max-width: 350px;
+}
+.form{
+background-color: antiquewhite;
+padding: 40px 40px;
+text-align: center;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+#title{
+    font-weight: 700;
+    font-size: 25px;
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    text-align: left;
+}
+input{
+    width: 100%;
+    border: 2px solid black;
+    
+}
+button{
+    
+    background-color: rgb(54, 22, 196);
+    border: 1px black;
+    font-size: 15px;
+    font-weight: 500;
+    
+    width: 100%;
+    color: aliceblue;
+    margin-top: 10px;
+}
